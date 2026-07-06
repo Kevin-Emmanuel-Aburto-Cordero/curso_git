@@ -1,4 +1,5 @@
 #Prueba de Cursos Gratis - Pruebas de curso GITHUD
+![Static Badge](https://img.shields.io/badge/Prueba-Prueba_Codigo_Facilito-darkcyan)
 
 En este repositorio encontraras codigo fuente de un sistema web de cursos.
 
